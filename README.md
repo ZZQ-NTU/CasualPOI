@@ -12,13 +12,6 @@ This folder splits the original single script into several files.
 - `train_eval.py`: training, validation, and loss.
 - `utils.py`: metrics, logging helpers, and positional encoding.
 
-## Important changes
-
-1. `function.json` is loaded and used as `alpha(p,n)` with key format `"pid,nid"`.
-2. Treatment graph edge weight is `alpha(p,n) * spatial_decay`.
-3. Control graph edge weight is `spatial_decay`.
-4. Neighbor representation is computed by mean pooling all non-center nodes in each weekly graph.
-5. Position encoding removes the extra outside multiplication by `lambda`.
 
 ## Run
 
